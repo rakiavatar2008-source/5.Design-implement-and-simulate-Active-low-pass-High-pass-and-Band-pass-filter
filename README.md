@@ -75,23 +75,36 @@ Let Ri = Rf = 10 KΩ
 **LPF:**
   **CIRCUIT DIAGRAM**
 
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/2e59d7d8-3060-48b1-95be-6b43330c04e2" />
 
   **MODEL GRAPH:**
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/8eb11ff7-abdc-42a5-8c77-7d91f396c932" />
 
 
   **TABULATION:**
- 
+ <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/91c95cba-afa1-4462-8400-579e9db5f1ee" />
+
+  **GRAPH:**
+<img width="739" height="1600" alt="image" src="https://github.com/user-attachments/assets/6bc5b12a-e103-49b1-8e83-d293dfeb3f14" />
+
 
 
 
 **HPF:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/3396cbe9-f18b-4b00-89ea-7eddbcc67bac" />
 
 
   **MODEL GRAPH:**
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/d4fe7b10-331f-4f4d-acd1-9f6ce553644d" />
 
 
   **TABULATION:**
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/618bffc7-43e3-4dd9-9775-416c0a0e2f3d" />
+
+ **GRAPH:**
+ <img width="739" height="1600" alt="image" src="https://github.com/user-attachments/assets/ede9e969-93d8-499b-af84-06c4ae02fe2d" />
+
 
   **BPF:**
   **CIRCUIT DIAGRAM**
