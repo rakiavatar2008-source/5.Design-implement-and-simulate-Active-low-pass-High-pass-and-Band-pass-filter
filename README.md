@@ -134,7 +134,17 @@ GRAPH
  
   **LT SPICE**
   **CIRCUIT and Waveform**
-  
+    
+  **LOW PASS FILTER:**
+  <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/2030c136-1fb6-4130-bf16-02e2161f913d" />
+**HIGH PASS FILTER**
+
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/9e9a9120-5ca3-4375-9a48-46a8c128a045" />
+
+**BAND PASS FILTER**
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/d5ef21ad-c200-452d-bb85-93a69d2e6939" />
+
+
 
 **RESULT:**
 Thus the Active Low pass, High pass and Band Pass Filters are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
