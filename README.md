@@ -107,14 +107,22 @@ Let Ri = Rf = 10 KΩ
 
 
   **BPF:**
-  **CIRCUIT DIAGRAM**
+    **CIRCUIT DIAGRAM**
+
+<img width="1600" height="833" alt="image" src="https://github.com/user-attachments/assets/3c51058c-312c-4ac4-902e-7adc7a8c6e26" />
 
 
   **MODEL GRAPH:**
 
+<img width="1600" height="906" alt="image" src="https://github.com/user-attachments/assets/3c6b197d-f105-44b4-a9a3-c6b4ba27e21c" />
+GRAPH
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/cb7d60a8-2e48-4e2e-b427-f1d38a7a144b" />
 
   **TABULATION:**
+<img width="1600" height="1070" alt="image" src="https://github.com/user-attachments/assets/a5070f03-bb70-4960-a9ea-1f39f77be4ff" />
 
+**LT-SPICE Tool:PROCEDURE:**
+•	Double click on LT-Spice icon.
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
 •	New schematic window open.
